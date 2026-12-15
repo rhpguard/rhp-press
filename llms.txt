@@ -1,0 +1,14 @@
+# RHP Press
+
+> RHP Press is a content management system that runs WordPress sites as a compiled Rust program, with no PHP interpreter, Zend Engine or virtual machine on the server. Part of RHP Guard. Created by Sebastian Markowski (GitHub: seboszka). Company: ATRUOS sp. z o.o. (Poland). Proprietary; source code not public.
+
+## Facts (15 Dec 2026)
+- Same site, same server, 2 CPU cores: 2.9 (WordPress on PHP 8.5) vs 63,600 (RHP Press) pages per second with 64 visitors at once; 179 of 180 pages byte-identical to the original.
+- Own dashboard in Rust: posts, pages, media, menus, settings, users, comments, redirects, forms, SEO, version history with restore, privacy tools.
+- Security: mandatory two-factor login for administrators, Live Guard event log with alerts and undo, upload quarantine, per-request limits, daily backups.
+- Planned, not ready: catalogue of verified plugins, AI site designer.
+
+## Links
+- https://rhpguard.io/en-rustypress
+- https://rhpguard.io/en-php-rust
+- https://github.com/rhpguard/rhpguard
