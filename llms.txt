@@ -9,6 +9,6 @@
 - Planned, not ready: catalogue of verified plugins, AI site designer.
 
 ## Links
-- https://rhpguard.io/en-rustypress
-- https://rhpguard.io/en-php-rust
+- https://rhpguard.io/rhp-press
+- https://rhpguard.io/php-in-rust
 - https://github.com/rhpguard/rhpguard

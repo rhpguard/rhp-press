@@ -52,9 +52,9 @@ Measured on the server without network and HTTPS. Full log: [STATUS.md](https://
 
 ## Links
 
-- Product page: [rhpguard.io/en-rustypress](https://rhpguard.io/en-rustypress)
-- PHP in Rust — the engine: [rhpguard.io/en-php-rust](https://rhpguard.io/en-php-rust)
-- Demo: [rhpguard.io/en-demo](https://rhpguard.io/en-demo) · Pricing: [rhpguard.io/en-pricing](https://rhpguard.io/en-pricing)
+- Product page: [rhpguard.io/rhp-press](https://rhpguard.io/rhp-press)
+- PHP in Rust — the engine: [rhpguard.io/php-in-rust](https://rhpguard.io/php-in-rust)
+- Demo: [rhpguard.io/demo](https://rhpguard.io/demo) · Pricing: [rhpguard.io/pricing](https://rhpguard.io/pricing)
 - Audit, migration and security: [rhpguard/rhpguard](https://github.com/rhpguard/rhpguard)
 - FAQ: [FAQ.md](FAQ.md) · Report a vulnerability: [SECURITY.md](https://github.com/rhpguard/rhpguard/blob/main/SECURITY.md)
 
